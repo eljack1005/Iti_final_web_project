@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <style>
+    
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #8b2c19;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .branches-section {
+            flex: 2;
+            min-width: 400px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .section-header {
+            background: linear-gradient(135deg, #8b2c19, #983827);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .section-header h2 {
+            margin-bottom: 5px;
+        }
+
+        .section-header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* Branches Table */
+        .branches-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .branches-table th {
+            background-color: #8b2c19;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .branches-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+
+        .branches-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .branches-table tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .branch-name {
+            font-weight: bold;
+            color: #8b2c19;
+            font-size: 16px;
+        }
+
+
+
+        .phone-numbers {
+            color: #333;
+        }
+
+        .phone-numbers span {
+            display: block;
+            color: #983827;
+            font-weight: bold;
+            margin-bottom: 3px;
+        }
+
+    
+
+        .contact-form-section {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 30px;
+            height: fit-content;
+        }
+
+        .contact-form-section h2 {
+            color: #8b2c19;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #983827;
+            padding-bottom: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #983827;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #8b2c19, #983827);
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Contact Info Box */
+        .contact-info-box {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            border-left: 4px solid #983827;
+        }
+
+        .contact-info-box h3 {
+            color: #8b2c19;
+            margin-bottom: 15px;
+        }
+
+        .contact-info-box p {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .contact-info-box .icon {
+            margin-right: 10px;
+        }
+
+     
+    </style>
+</head>
+<body>
+    <h1>📞 Contact Us</h1>
+    <p class="subtitle">Visit our branches or send us a message</p>
+
+    <div class="contact-container">
+        <div class="branches-section">
+            <div class="section-header">
+                <h2>Our Branches</h2>
+                <p>Find the nearest Sizzler Haven location</p>
+            </div>
+
+            <table class="branches-table">
+                <thead>
+                    <tr>
+                        <th>Branch</th>
+                        <th>Phone Number</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <span class="branch-name">Maadi</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span> 02 2358 1234</span>
+                            <span> 010 1234 5678</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <span class="branch-name">City Stars</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span> 02 2480 2345</span>
+                            <span> 011 2345 6789</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <span class="branch-name">Cairo Festival City Mall</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span> 02 2890 3456</span>
+                            <span> 012 3456 7890</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <span class="branch-name">Mall of Egypt</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span> 02 3820 4567</span>
+                            <span> 015 4567 8901</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <span class="branch-name">Point 90 Mall</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span> 02 2617 5678</span>
+                            <span> 010 5678 9012</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <span class="branch-name">Mohandessin</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span> 02 3345 6789</span>
+                            <span> 011 6789 0123</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <span class="branch-name">Mall of Arabia</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span> 02 3850 7890</span>
+                            <span> 012 7890 1234</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <span class="branch-name">City Centre Almaza</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span> 02 2480 8901</span>
+                            <span> 015 8901 2345</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <span class="branch-name">District 5</span>
+                        </td>
+                        <td class="phone-numbers">
+                            <span style="color: #999;"> Coming Soon</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="contact-form-section">
+            <h2>Send Us a Message</h2>
+
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX">
+                </div>
+
+                <div class="form-group">
+                    <label for="branch">Select Branch</label>
+                    <select id="branch" name="branch">
+                        <option value="">-- All Branches --</option>
+                        <option value="maadi">Maadi</option>
+                        <option value="citystars">City Stars</option>
+                        <option value="festival">Cairo Festival City Mall</option>
+                        <option value="mallegypt">Mall of Egypt</option>
+                        <option value="point90">Point 90 Mall</option>
+                        <option value="mohandessin">Mohandessin</option>
+                        <option value="mallarabia">Mall of Arabia</option>
+                        <option value="almaza">City Centre Almaza</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" required placeholder="How can we help you?"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    📩 Send Message
+                </button>
+            </form>
+
+            <div class="contact-info-box">
+                <h3>📧 General Contact</h3>
+                <p><span class="icon">📞</span> Hotline: 19XXX</p>
+                <p><span class="icon">📧</span> Email: info@sizzlerhaven.com</p>
+                <p><span class="icon">🕐</span> Hours: 12:00 PM - 12:00 AM</p>
+                <p><span class="icon">📍</span> Headquarters: Cairo, Egypt</p>
+            </div>
+        </div>
+    </div>
+
+    <br><br>
+</body>
+</html>

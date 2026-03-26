@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Reviews</title>
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #8b2c19;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .average-rating {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 300px;
+            margin: 0 auto 40px auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .average-rating .stars {
+            color: #f39c12;
+            font-size: 24px;
+            margin: 10px 0;
+        }
+
+        .average-rating .rating-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #8b2c19;
+        }
+
+        .average-rating .total-reviews {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .reviews-container {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .review-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .customer-image {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #983827;
+            flex-shrink: 0;
+        }
+
+        .review-content {
+            flex: 1;
+        }
+
+        .customer-name {
+            color: #8b2c19;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .star-rating {
+            color: #f39c12;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .review-date {
+            color: #999;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .review-comment {
+            color: #333;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        
+
+        .write-review {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .write-review-btn {
+            background-color: #8b2c19;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .write-review-btn:hover {
+            opacity: 0.9;
+        }
+
+      
+    </style>
+</head>
+<body>
+    <h1>Customer Reviews</h1>
+    <p class="subtitle">See what our customers say about us</p>
+
+    <div class="average-rating">
+        <div class="rating-number">4.8</div>
+        <div class="stars">★★★★★</div>
+        <div class="total-reviews">Based on 250+ reviews</div>
+    </div>
+
+    <div class="write-review">
+        <a href="contact.html" target="content_frame" class="write-review-btn">
+            ✍️ Write a Review
+        </a>
+    </div>
+
+    <div class="reviews-container">
+        
+        <div class="review-card">
+            <img src="imgs/TamerElgayar.jpg" alt="elgayar" class="customer-image">
+            <div class="review-content">
+                <div class="customer-name">
+                    Tamer Elgayar
+                </div>
+                <div class="star-rating">★★★★★</div>
+                <div class="review-date">January 10, 2026</div>
+                <p class="review-comment">
+                    البتنجان اخد البرجر في حتة تانية
+                </p>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="imgs/shamshon.jpeg" alt="Plankton" class="customer-image">
+            <div class="review-content">
+                <div class="customer-name">
+                    Plankton
+                </div>
+                <div class="star-rating">★</div>
+                <div class="review-date">January 8, 2026</div>
+                <p class="review-comment">
+                    Worst experience ever, bad treatment from the staff and the food was poisened
+                </p>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="imgs/MnaBakolYamaAho.jpeg" alt="hour and half" class="customer-image">
+            <div class="review-content">
+                <div class="customer-name">
+                    hour and half
+                </div>
+                <div class="star-rating">★★★★★</div>
+                <div class="review-date">January 5, 2026</div>
+                <p class="review-comment">
+                    منا باكل ياما اهو
+                </p>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="imgs/cocsalBaba.jpeg" alt="cocsalBaba" class="customer-image">
+            <div class="review-content">
+                <div class="customer-name">
+                    Cocsal Baba
+                </div>
+                <div class="star-rating">★★★★★</div>
+                <div class="review-date">January 3, 2026</div>
+                <p class="review-comment">
+                    Ordered for a birthday party and everyone loved it! The variety in the menu is impressive. Fresh ingredients and beautiful presentation. Thank you!
+                </p>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="imgs/AmrElhady.jpeg" alt="Amr Elhady" class="customer-image">
+            <div class="review-content">
+                <div class="customer-name">
+                    Amr Elhady
+                </div>
+                <div class="star-rating">★★★★☆</div>
+                <div class="review-date">December 28, 2025</div>
+                <p class="review-comment">
+                    البرجر جوسي بس البطاطس مش كرانشي كفاية
+            </div>
+        </div>
+
+    </div>
+
+    <br><br>
+</body>
+</html>

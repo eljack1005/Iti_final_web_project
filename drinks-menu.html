@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drinks Menu</title>
+    <style>
+        
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #8b2c19;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #8b2c19;
+            border-bottom: 3px solid #983827;
+            padding-bottom: 10px;
+            margin: 30px 0 20px 0;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 280px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-content h3 {
+            color: #8b2c19;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: #983827;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .add-to-cart {
+            background-color: #8b2c19;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .add-to-cart:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <h1>🥤 Our Drinks Menu</h1>
+
+    <h2>Soft Drinks</h2>
+    <div class="menu-container">
+        <div class="menu-card">
+            <img src="imgs/CocaCola.png" alt="Coca Cola">
+            <div class="card-content">
+                <h3>Coca Cola</h3>
+                <p>Classic refreshing cola drink served chilled with ice.</p>
+                <div class="price">25.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="imgs/sprite.png" alt="Sprite">
+            <div class="card-content">
+                <h3>Sprite</h3>
+                <p>Light and crisp lemon-lime flavored soft drink.</p>
+                <div class="price">25.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="imgs/pepsi.png" alt="Pepsi">
+            <div class="card-content">
+                <h3>Pepsi</h3>
+                <p>Bold cola taste with a refreshing finish with ice.</p>
+                <div class="price">25.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="imgs/fanta.png" alt="Fanta">
+            <div class="card-content">
+                <h3>Fanta Orange</h3>
+                <p>Sweet and fruity orange flavored soft drink.</p>
+                <div class="price">25.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <h2>Juices</h2>
+    <div class="menu-container">
+        <div class="menu-card">
+            <img src="imgs/OrangeJuice.jpeg" alt="Orange Juice">
+            <div class="card-content">
+                <h3>Fresh Orange Juice</h3>
+                <p>100% freshly squeezed oranges with no added sugar.</p>
+                <div class="price">45.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="imgs/MangoJuice.jpeg" alt="Mango Juice">
+            <div class="card-content">
+                <h3>Mango Juice</h3>
+                <p>Rich and creamy tropical fresh mango blend.</p>
+                <div class="price">55.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="menu-card">
+            <img src="imgs/WatermelonJuice.webp" alt="Watermelon Juice">
+            <div class="card-content">
+                <h3>Watermelon Juice</h3>
+                <p>Refreshing watermelon juice with mint leaves.</p>
+                <div class="price">50.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="menu-card">
+            <img src="imgs/Strawberry.jpeg" alt="Mixed Juice">
+            <div class="card-content">
+                <h3>Strawberry Milk</h3>
+                <p>creamy, and refreshing drink, prepared by sweetening mashed strawberries</p>
+                <div class="price">60.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hot Beverages Section -->
+    <h2>Hot Beverages</h2>
+    <div class="menu-container">
+        <!-- Card 9 -->
+        <div class="menu-card">
+            <img src="imgs/AmericanCoffee.jpeg" alt="Coffee">
+            <div class="card-content">
+                <h3>American Coffee</h3>
+                <p>Strong brewed coffee served hot in a mug.</p>
+                <div class="price">40.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="menu-card">
+            <img src="imgs/Cappuccino.jpeg" alt="Cappuccino">
+            <div class="card-content">
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk and foam topping.</p>
+                <div class="price">55.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Card 11 -->
+        <div class="menu-card">
+            <img src="imgs/BlackTea.jpg" alt="Tea">
+            <div class="card-content">
+                <h3>Black Tea</h3>
+                <p>Classic Egyptian black tea with optional mint.</p>
+                <div class="price">20.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Card 12 -->
+        <div class="menu-card">
+            <img src="imgs/HotChocolate.jpg" alt="Hot Chocolate">
+            <div class="card-content">
+                <h3>Hot Chocolate</h3>
+                <p>Rich cocoa drink with whipped cream on top.</p>
+                <div class="price">50.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Water Section -->
+    <h2>Water</h2>
+    <div class="menu-container">
+        <!-- Card 13 -->
+        <div class="menu-card">
+            <img src="imgs/baraka.png" alt="Small Water">
+            <div class="card-content">
+                <h3>Small Water Bottle</h3>
+                <p>330ml purified drinking water.</p>
+                <div class="price">10.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Card 14 -->
+        <div class="menu-card">
+            <img src="imgs/elano.jpg" alt="Large Water">
+            <div class="card-content">
+                <h3>Large Water Bottle</h3>
+                <p>1.5L purified drinking water for the table.</p>
+                <div class="price">20.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Card 15 -->
+        <div class="menu-card">
+            <img src="imgs/SparklingWater.jpeg" alt="Sparkling Water">
+            <div class="card-content">
+                <h3>Sparkling Water</h3>
+                <p>500ml carbonated mineral water.</p>
+                <div class="price">30.00 E£</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <br><br>
+</body>
+</html>

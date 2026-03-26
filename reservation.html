@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sizzler - Reservation</title>
+</head>
+<body style="text-align: center; font-family: 'Segoe UI', sans-serif; background-color: #f4f4f4; padding: 50px 20px;">
+
+    <h2 style="color: #8b2c19; font-size: 30px; text-transform: uppercase;">Make a Reservation</h2>
+    <p style="color: #666; margin-bottom: 30px;">Fill the form below to book your table.</p>
+
+    <form action="#" method="POST" style="display: inline-block; text-align: left; background: white; padding: 30px; border: 1px solid #ddd; border-radius: 8px; max-width: 400px; width: 100%; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+        
+        <!-- Full Name -->
+        <div style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: bold; color: #444;">Full Name:</label>
+            <input type="text" name="name" placeholder="Your Name" required 
+                   style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+        </div>
+        
+        <!-- Phone Number -->
+        <div style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: bold; color: #444;">Phone Number:</label>
+            <input type="tel" name="phone" placeholder="01XXXXXXXXX" required 
+                   style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+        </div>
+
+        <!-- Branch Selection -->
+        <div style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: bold; color: #444;">Select Branch:</label>
+            <select name="branch" required 
+                    style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: inherit; background-color: white;">
+                <option value="">-- Choose a Branch --</option>
+                <option value="maadi">Maadi</option>
+                <option value="citystars">City Stars</option>
+                <option value="festival">Cairo Festival City Mall</option>
+                <option value="mallegypt">Mall of Egypt</option>
+                <option value="point90">Point 90 Mall - 5th Settlement</option>
+                <option value="mohandessin">Mohandessin</option>
+                <option value="mallarabia">Mall of Arabia</option>
+                <option value="almaza">City Centre Almaza</option>
+            </select>
+        </div>
+        
+        <!-- Date & Time -->
+        <div style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: bold; color: #444;">Date & Time:</label>
+            <input type="datetime-local" name="date" required 
+                   style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: inherit;">
+        </div>
+        
+        <!-- Number of Guests -->
+        <div style="margin-bottom: 30px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: bold; color: #444;">Number of Guests:</label>
+            <input type="number" name="guests" min="1" max="15" placeholder="2" required 
+                   style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+        </div>
+        
+        <!-- Submit Button -->
+        <button type="submit" style="width: 100%; background: linear-gradient(135deg, #8b2c19, #983827); color: white; border: none; padding: 14px; border-radius: 5px; font-weight: bold; font-size: 16px; cursor: pointer;">
+            Confirm Reservation
+        </button>
+
+    </form>
+
+    <br><br>
+    <a href="home.html" target="content_frame" style="color: #6b2c20; text-decoration: none; font-weight: bold; font-size: 15px; border-bottom: 1px solid #6b2c20; padding-bottom: 2px;">
+        ← Back to Home Page
+    </a>
+
+</body>
+</html>

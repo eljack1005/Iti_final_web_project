@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Confirmed</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        /* Main Container */
+        .confirmation-container {
+            max-width: 600px;
+            margin: 50px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        /* Success Icon */
+        
+        .success-icon span {
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        /* Success Message */
+        .success-message h1 {
+            color: #8b2c19;
+            margin-bottom: 10px;
+        }
+
+        .success-message p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* Order Number */
+        .order-number {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            border-left: 4px solid #983827;
+        }
+
+        .order-number span {
+            color: #8b2c19;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Order Details Table */
+        .order-details {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        .order-details td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+            color: #333;
+        }
+
+        .order-details tr:last-child td {
+            border-bottom: none;
+        }
+
+        .order-details .label {
+            font-weight: bold;
+            color: #8b2c19;
+            width: 40%;
+        }
+
+        /* Order Summary Table */
+        .order-summary {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+
+        .order-summary h3 {
+            color: #8b2c19;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #983827;
+            padding-bottom: 10px;
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .summary-table td {
+            padding: 8px 0;
+            color: #333;
+        }
+
+        .summary-table .price {
+            text-align: right;
+            color: #983827;
+            font-weight: bold;
+        }
+
+        .summary-table .total {
+            border-top: 2px solid #8b2c19;
+            padding-top: 15px;
+            font-size: 16px;
+            color: #8b2c19;
+        }
+
+        /* Delivery Info */
+        .delivery-info {
+            background-color: #fff3f0;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            border: 1px solid #983827;
+        }
+
+        .delivery-info h3 {
+            color: #8b2c19;
+            margin-bottom: 10px;
+        }
+
+        .delivery-info p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Buttons */
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn-home {
+            background-color: #8b2c19;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+        }
+
+        .btn-home:hover {
+            opacity: 0.9;
+        }
+
+        .btn-menu {
+            background: white;
+            color: #8b2c19;
+            border: 2px solid #8b2c19;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+        }
+
+        .btn-menu:hover {
+            background-color: #8b2c19;
+            color: white;
+        }
+
+        /* Contact Info */
+        .contact-info {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .contact-info p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="confirmation-container">
+        <!-- Success Icon -->
+        
+        <!-- Success Message -->
+        <div class="success-message">
+            <h1>Order Placed Successfully!</h1>
+            <p>Thank you for your order. We're preparing it now.</p>
+        </div>
+
+        <!-- Order Number -->
+        <div class="order-number">
+            <p>Order Number: <span>#ORD-2026-00157</span></p>
+        </div>
+
+        <!-- Order Details -->
+        <table class="order-details">
+            <tr>
+                <td class="label">Customer Name:</td>
+                <td>Jack Smith</td>
+            </tr>
+            <tr>
+                <td class="label">Order Date:</td>
+                <td>January 15, 2026 - 2:30 PM</td>
+            </tr>
+            <tr>
+                <td class="label">Delivery Method:</td>
+                <td>Home Delivery</td>
+            </tr>
+            <tr>
+                <td class="label">Payment Method:</td>
+                <td>Cash on Delivery</td>
+            </tr>
+        </table>
+
+        <!-- Order Summary -->
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <table class="summary-table">
+                <tr>
+                    <td>Grilled Salmon (x1)</td>
+                    <td class="price">380.00 E£</td>
+                </tr>
+                <tr>
+                    <td>Prime Beef Steak (x1)</td>
+                    <td class="price">450.00 E£</td>
+                </tr>
+                <tr>
+                    <td>French Fries (x2)</td>
+                    <td class="price">150.00 E£</td>
+                </tr>
+                <tr>
+                    <td>Orange Juice (x1)</td>
+                    <td class="price">45.00 E£</td>
+                </tr>
+                <tr>
+                    <td>Chocolate Cake (x1)</td>
+                    <td class="price">135.00 E£</td>
+                </tr>
+                <tr>
+                    <td>Subtotal</td>
+                    <td class="price">1,160.00 E£</td>
+                </tr>
+                <tr>
+                    <td>Delivery Fee</td>
+                    <td class="price">30.00 E£</td>
+                </tr>
+                <tr>
+                    <td>Tax (14%)</td>
+                    <td class="price">162.40 E£</td>
+                </tr>
+                <tr class="total">
+                    <td><strong>Grand Total</strong></td>
+                    <td class="price"><strong>1,352.40 E£</strong></td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Delivery Info -->
+        <div class="delivery-info">
+            <h3> Delivery Information</h3>
+            <p><strong>Estimated Delivery Time:</strong> 30-45 minutes</p>
+            <p><strong>Delivery Address:</strong> Cairo, Egypt</p>
+            <p>You will receive a confirmation call before delivery.</p>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="btn-container">
+            <a href="home.html" target="content_frame" class="btn-home">
+                 Return to Home
+            </a>
+            <a href="food-menu.html" target="content_frame" class="btn-menu">
+                 Continue Shopping
+            </a>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <p> Need help? Call us: 19825</p>
+            <p> Email: support@sizzler.com</p>
+        </div>
+    </div>
+</body>
+</html>

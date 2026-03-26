@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Header</title>
+    <style>
+       
+        body {
+            font-family: 'Arial';
+            background: linear-gradient(135deg, #8b2c19, #983827);
+            height: 80px;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+            padding: 0 30px;
+        }
+
+        .logo {
+            flex: 1;
+        }
+
+        .logo img {
+            height: 60px;
+            width: auto;
+        }
+
+        .nav-menu {
+            flex: 2;
+            text-align: center;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+
+    
+
+        .cart-icon {
+            flex: 1;
+            text-align: right;
+        }
+
+        .cart-icon a {
+            text-decoration: none;
+        }
+
+        .cart-icon img {
+            height: 40px;
+            width: auto;
+        }
+
+    
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="logo">
+            <a href="home.html" target="content_frame">
+                <img src="imgs/Sizzlerlogo.png" alt="Sizzler Haven Restaurant Logo">
+            </a>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="home.html" target="content_frame">Home</a>
+            <a href="about.html" target="content_frame">About Us</a>
+            <a href="food-menu.html" target="content_frame">Food Menu</a>
+            <a href="drinks-menu.html" target="content_frame">Drinks</a>
+            <a href="reservation.html" target="content_frame">Reservation</a>
+        </nav>
+
+        <div class="cart-icon">
+            <a href="cart.html" target="content_frame">
+                <img src="imgs/cart2.png" alt="Shopping Cart">
+            </a>
+        </div>
+    </div>
+</body>
+</html>

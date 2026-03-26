@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Cart</title>
+    <style>
+       
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .cart-header {
+            background-color: #8b2c19;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .cart-header h1 {
+            margin-bottom: 10px;
+        }
+
+        .item-count {
+            background-color: white;
+            color: #8b2c19;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .cart-table {
+            width: 100%;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .cart-table th {
+            background-color: #8b2c19;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .cart-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+
+        .cart-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .cart-table tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .quantity-input {
+            width: 60px;
+            padding: 5px;
+            text-align: center;
+            border: 1px solid #983827;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .cart-item-img {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 5px;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+
+        .item-name {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .price {
+            color: #983827;
+            font-weight: bold;
+        }
+
+        .total-row {
+            background-color: #f9f9f9;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .total-row td {
+            border-top: 2px solid #8b2c19;
+        }
+
+        .checkout-btn {
+            background-color: #8b2c19;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+        }
+
+        .checkout-btn:hover {
+            opacity: 0.9;
+        }
+
+        .continue-shopping {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .continue-shopping a {
+            color: #8b2c19;
+            text-decoration: none;
+        }
+
+        .continue-shopping a:hover {
+            text-decoration: underline;
+        }
+
+       
+    </style>
+</head>
+<body>
+    <div class="cart-header">
+        <h1>🛒 Shopping Cart</h1>
+        <span class="item-count">5 Items</span>
+    </div>
+
+    <table class="cart-table">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <img src="imgs/grilledSalmon.jpeg" alt="Salmon" class="cart-item-img">
+                    <span class="item-name">Grilled Salmon</span>
+                </td>
+                <td class="price">380.00 E£</td>
+                <td>
+                    <input type="number" class="quantity-input" value="1" min="0" max="10">
+                </td>
+                <td class="price">380.00 E£</td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="imgs/steak.jpeg" alt="Steak" class="cart-item-img">
+                    <span class="item-name">Prime Beef Steak</span>
+                </td>
+                <td class="price">450.00 E£</td>
+                <td>
+                    <input type="number" class="quantity-input" value="1" min="0" max="10">
+                </td>
+                <td class="price">450.00 E£</td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="imgs/FrenchFries.jpeg" alt="Fries" class="cart-item-img">
+                    <span class="item-name">French Fries</span>
+                </td>
+                <td class="price">75.00 E£</td>
+                <td>
+                    <input type="number" class="quantity-input" value="2" min="0" max="10">
+                </td>
+                <td class="price">150.00 E£</td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="imgs/OrangeJuice.jpeg" alt="Orange Juice" class="cart-item-img">
+                    <span class="item-name">Fresh Orange Juice</span>
+                </td>
+                <td class="price">45.00 E£</td>
+                <td>
+                    <input type="number" class="quantity-input" value="1" min="0" max="10">
+                </td>
+                <td class="price">45.00 E£</td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="imgs/ChocolateCake.jpeg" alt="Cake" class="cart-item-img">
+                    <span class="item-name">Chocolate Cake</span>
+                </td>
+                <td class="price">135.00 E£</td>
+                <td>
+                    <input type="number" class="quantity-input" value="1" min="0" max="10">
+                </td>
+                <td class="price">135.00 E£</td>
+            </tr>
+
+            <tr class="total-row">
+                <td colspan="3" style="text-align: right;">Subtotal:</td>
+                <td class="price">1,160.00 E£</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+
+    <a href="checkout.html" target="content_frame" class="checkout-btn">
+        Proceed to Checkout →
+    </a>
+
+    <div class="continue-shopping">
+        <a href="food-menu.html" target="content_frame">← Continue Shopping</a>
+    </div>
+
+    <br><br>
+</body>
+</html>
